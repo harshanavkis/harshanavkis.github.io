@@ -28,7 +28,7 @@ Work Experience
 Publications
 ====
 
-Jigsaw: Transparent Cross-Rack Accelerator Disaggregation via Hardware-Offloaded Device Emulation
+Jigsaw: Transparent Cross-Rack Accelerator Disaggregation via Hardware-Offloaded Device Emulation  
 _<ins>Harshavardhan Unnibhavi</ins>, Maximilian Jäcklein, Atsushi Koshiba, Masanori Misono, Pramod Bhatotia._  
 __USENIX NSDI '27__  
 [[Paper]()][[Code]()][[Presentation]()]
