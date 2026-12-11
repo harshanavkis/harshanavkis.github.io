@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student at the Technical University of Munich, advised by [Prof. Pramod Bhatotia](https://dse.in.tum.de/bhatotia/) at the [Systems Research Group](https://dse.in.tum.de/). My research focuses on confidential computing, operating systems, and emerging hardware architectures. The central theme of my work is employing a hardware-software co-design approach to ensure high performance, security, and reliability.
+I am a PhD student at the Technical University of Munich, advised by [Prof. Pramod Bhatotia](https://dse.in.tum.de/bhatotia/) at the [Systems Research Group](https://dse.in.tum.de/). I am broadly interested in systems research, with an emphasis on operating systems, networking, and emerging hardware architectures. The central theme of my current work is to employ a hardware-software co-design approach to develop secure systems that scale well and are resilient to failures.
 
 Work Experience
 ===
