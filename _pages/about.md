@@ -14,19 +14,12 @@ I am a PhD student at the Technical University of Munich, advised by [Prof. Pram
 Work Experience
 ===
 
-**2026 (Present)** &emsp; **Huawei Research**, Research Intern, Munich.<br>
-&emsp; • Mentors: Dr. Javier Picorel<br>
-
-**2026** &emsp;           **Google**, Student Researcher, Remote.<br>
-&emsp; • Mentors: Dr. Behnam Montazeri, Dr. Arjun Singhvi<br>
-&emsp; • Part of the [host networking team](https://research.google/teams/network-infrastructure/).
-
-**2025** &emsp;           **Google**, Software Engineering Intern, Sunnyvale, USA.<br>
-&emsp; • Mentors: Dr. Behnam Montazeri, Dr. Arjun Singhvi<br>
-&emsp; • Part of the [host networking team](https://research.google/teams/network-infrastructure/).
-
-**2024** &emsp;           **Intel Labs**, Research Intern, Munich, Germany.<br>
-&emsp; • Mentors: Dr. Dmitrii Kuvaiskii, Mona Vij
+| Year | Company | Role and details |
+| --- | --- | --- |
+| **2026 (Present)** | **Huawei Research** | Research Intern, Munich.<br>Mentors: Dr. Javier Picorel |
+| **2026** | **Google** | Student Researcher, Remote.<br>Mentors: Dr. Behnam Montazeri, Dr. Arjun Singhvi<br>Part of the [host networking team](https://research.google/teams/network-infrastructure/). |
+| **2025** | **Google** | Software Engineering Intern, Sunnyvale, USA.<br>Mentors: Dr. Behnam Montazeri, Dr. Arjun Singhvi<br>Part of the [host networking team](https://research.google/teams/network-infrastructure/). |
+| **2024** | **Intel Labs** | Research Intern, Munich, Germany.<br>Mentors: Dr. Dmitrii Kuvaiskii, Mona Vij |
 
 Publications
 ====
@@ -34,7 +27,7 @@ Publications
 Jigsaw: Transparent Cross-Rack Accelerator Disaggregation via Hardware-Offloaded Device Emulation  
 _<ins>Harshavardhan Unnibhavi</ins>, Maximilian Jäcklein, Atsushi Koshiba, Masanori Misono, Pramod Bhatotia._  
 __USENIX NSDI '27__  
-[[Paper]()][[Code]()][[Presentation]()]
+[[Paper]()][[Code]()][[Presentation]() ]
 
 IronBus: A Decentralized Trusted Bus for Accelerators - A HW-SW Co-Designed Trusted Acceleration Interface    
 _<ins>Harshavardhan Unnibhavi</ins>, Julian Pritzi, Atsushi Koshiba, Nuno Santos, Pramod Bhatotia._  
