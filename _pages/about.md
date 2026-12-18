@@ -14,7 +14,7 @@ I am a PhD student at the Technical University of Munich, advised by [Prof. Pram
 Work Experience
 ===
 
-**2026 - Present** &emsp; **Huawei Research**, Research Intern, Munich/Zurich.<br>
+**2026 (Present)** &emsp; **Huawei Research**, Research Intern, Munich/Zurich.<br>
 &emsp; • Mentors: Dr. Javier Picorel<br>
 
 **2026** &emsp; **Google**, Student Researcher, Remote.<br>
