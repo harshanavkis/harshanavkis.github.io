@@ -27,7 +27,7 @@ Publications
 Jigsaw: Transparent Cross-Rack Accelerator Disaggregation via Hardware-Offloaded Device Emulation  
 _<ins>Harshavardhan Unnibhavi</ins>, Maximilian Jäcklein, Atsushi Koshiba, Masanori Misono, Pramod Bhatotia._  
 __USENIX NSDI '27__  
-[[Paper]()][[Code]()][[Presentation]() ]
+[[Paper]()][[Code]()][[Presentation]()]
 
 IronBus: A Decentralized Trusted Bus for Accelerators - A HW-SW Co-Designed Trusted Acceleration Interface    
 _<ins>Harshavardhan Unnibhavi</ins>, Julian Pritzi, Atsushi Koshiba, Nuno Santos, Pramod Bhatotia._  
